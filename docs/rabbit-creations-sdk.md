@@ -17,7 +17,7 @@ Creations are static HTML, CSS, and JavaScript pages shown in the R1 Android Web
 
 ## Delivery
 
-Rabbit's [Creations page](https://www.rabbit.tech/creations) says to install creations by scanning their QR codes on the R1. The official SDK repo describes its QR tool as self-hostable. Thus deployment requires hosting the static app at an R1-reachable URL and installing via QR; USB vendor/product identification alone does not establish ADB availability.
+Rabbit's [Creations page](https://www.rabbit.tech/creations) says to install creations by scanning their QR codes on the R1. The official SDK repo describes its QR tool as self-hostable. Its generator encodes a JSON object with `title`, `url`, `description`, `iconUrl`, and `themeColor`; the R1's “add via QR code” flow reads that payload. Rabbit's [current installation guide](https://www.rabbit.tech/support/article/how-to-use-r1-creations) also documents OS3-hosted creation and approval for public hosting. For third-party delivery, host the static app over HTTPS and install from its QR. Anyone with a public link can add that Creation to their own R1, so do not include secrets. USB vendor/product identification alone does not establish ADB availability.
 
 ## This project
 
@@ -27,4 +27,5 @@ The contact page at `https://khfg.de/contact` supplies Kai Höfig's name, mailin
 
 - [Official SDK repository](https://github.com/rabbit-hmi-oss/creations-sdk)
 - [SDK trigger reference](https://github.com/rabbit-hmi-oss/creations-sdk/blob/main/plugin-demo/reference/creation-triggers.md)
+- [Rabbit guide to creating and installing Creations](https://www.rabbit.tech/support/article/how-to-use-r1-creations)
 - [Rabbit Creations gallery and QR installation information](https://www.rabbit.tech/creations)
