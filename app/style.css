@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f0e9;
+  color: #21231f;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 240px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.contact-card {
+  position: relative;
+  display: flex;
+  min-height: 262px;
+  height: calc(100vh - 20px);
+  flex-direction: column;
+  overflow: hidden;
+  padding: 17px 16px 12px;
+  border: 1px solid #d1cec4;
+  background: #faf9f5;
+}
+
+.topline,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.eyebrow,
+footer {
+  color: #74766e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d64a2f;
+}
+
+h1 {
+  margin: 19px 0 7px;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -1.3px;
+  line-height: 1;
+}
+
+.name {
+  margin: 0 0 7px;
+  color: #d64a2f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+address {
+  color: #55574f;
+  font-size: 12px;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin: 15px 0 10px;
+}
+
+.action {
+  display: flex;
+  min-width: 0;
+  min-height: 42px;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 11px;
+  border: 1px solid #d1cec4;
+  color: #21231f;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.action-primary {
+  border-color: #d64a2f;
+  background: #d64a2f;
+  color: #fffaf5;
+}
+
+.action span,
+.website-value b {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.website {
+  display: flex;
+  min-height: 37px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e0ddd4;
+  color: #74766e;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+.website-value {
+  color: #21231f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 9px;
+  border-top: 1px solid #e0ddd4;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+a:focus-visible {
+  outline: 2px solid #21231f;
+  outline-offset: 2px;
+}
+
+@media (min-width: 360px) {
+  body {
+    padding: 16px;
+  }
+
+  .contact-card {
+    height: min(450px, calc(100vh - 32px));
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 23px 21px 16px;
+  }
+
+  h1 {
+    margin-top: 32px;
+    font-size: 36px;
+  }
+
+  .name {
+    font-size: 16px;
+  }
+
+  address {
+    font-size: 14px;
+  }
+
+  .actions {
+    margin-top: 24px;
+  }
+}
